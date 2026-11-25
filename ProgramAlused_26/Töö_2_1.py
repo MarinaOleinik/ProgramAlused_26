@@ -158,3 +158,52 @@ else:
 
 print(" Arve Nr. 123456789")
 print(arve)
+
+# 9. Ruut
+# Kasutaja sisestab nelinurga nelja külje pikkused. Programm teatab, 
+# kas tegemist saab olla ruuduga (kõik küljed on võrdsed). 
+# Kontrolli ka, et kõik pikkused on positiivsed.
+# Koosta programmi kohta plokkskeem ja 
+# salvesta see PNG-pildina programmiga samasse kausta.
+try:
+    print("Nelinurga kontroll")
+    k1=float(input("1. külje pikkus: "))
+    k2=float(input("2. külje pikkus: "))
+    k3=float(input("3. külje pikkus: "))
+    k4=float(input("4. külje pikkus: "))
+    if k1>0 and k2>0 and k3>0 and k4>0:
+        if k1==k2==k3==k4:
+            print("Ruudu küljed")
+        else:
+            print("Nelinurga küljed")
+    else:
+        print("Viga: küljed peavad olema > 0")
+except ValueError:
+    print("Viga: On vaja ujukomaarv")
+
+# 10. Matemaatika
+# Kasutaja sisestab kaks arvu. 
+# Seejärel küsib programm, millist tehet ta soovib (+, -, *, /), ja kuvab tulemuse.
+# Kui sisestatakse tundmatu tehtemärk, kuva veateade.
+# Nulliga jagamise korral kuva arusaadav teade, mitte veateade Pythonist.
+# Koosta programmi kohta plokkskeem ja salvesta see PNG-pildina programmiga samasse kausta.   https://lucid.app/
+
+tehed=["+","-","*","/"]
+try:
+   arv1=float(input("Sisesta 1. arv: "))
+   arv2=float(input("Sisesta 2. arv: "))
+   tehe=input("Sisesta tehe: ")
+   if tehe in tehed:
+        if tehe=="+":
+            print(f"{arv1}{tehe}{arv2}={arv1+arv2}")
+        elif tehe=="-":
+            print(f"{arv1}{tehe}{arv2}={arv1-arv2}")
+        elif tehe=="/":
+           if arv2==0:
+               print("DIV/0")
+           else:
+               print(f"{arv1}{tehe}{arv2}={arv1/arv2}")
+   else:
+       print("Viga: tundmatu tehtemärk")
+except ValueError:
+    print("Viga: sisesta arvud")
