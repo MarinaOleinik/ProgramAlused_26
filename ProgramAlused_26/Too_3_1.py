@@ -1,5 +1,5 @@
-while True:
 
+while True:
     print("Vali :")
     valik=input("Üsenasded 1-7, 0 - väljumiseks")
     if valik=="1":
