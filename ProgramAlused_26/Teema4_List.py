@@ -92,3 +92,30 @@ print("Sisestatud arvud:", arvud)
 print("Tagurpidi:", arvud[::-1])   #arvud.reverse()  
 print("Kasvavalt:", sorted(arvud))
 print("Kahanevalt:", sorted(arvud, reverse=True))
+#5. Paaris ja paaritu
+# Loo 10 juhusliku arvuga list (1–100). (randint(1, 100))
+# Jaga arvud kahte uude listi: paarisarvud ja paaritud arvud. 
+# Väljasta mõlemad listid ja nende pikkused.
+arvud=[]
+paarus=[]
+paaritu=[]
+
+#arvud=[randint(1, 100) for i in range(10)]  # Loo 10 juhuslikku arvu vahemikus 1-100]
+
+for i in range(10):
+    arv = randint(1, 100)
+    arvud.append(arv)
+    if arv % 2 == 0:
+        paarus.append(arv)
+    else:
+        paaritu.append(arv)
+print("Paarisarvud:", paarus,"\nPaarisarvude arv:", len(paarus))
+print("Paaritud arvud:", paaritu, "\nPaaritud arvude arv:", len(paaritu))
+
+#6. Pikim sõna
+#Küsi lause. Väljasta sõnade arv, pikim sõna ja sõnad tähestiku järjekorras.
+lause = input("Sisesta lause: ")
+sõnad = lause.split()
+print("Sõnade arv:", len(sõnad))
+print("Pikim sõna:", max(sõnad, key=len))
+print("Sõnad tähestiku järjekorras:", sorted(sõnad))
