@@ -4,7 +4,7 @@
     <SchemaVersion>2.0</SchemaVersion>
     <ProjectGuid>c1ef98a3-177b-4a17-8a96-16628f69b981</ProjectGuid>
     <ProjectHome>.</ProjectHome>
-    <StartupFile>Teema4_List.py</StartupFile>
+    <StartupFile>Teema_5_Funktsioonid.py</StartupFile>
     <SearchPath>
     </SearchPath>
     <WorkingDirectory>.</WorkingDirectory>
@@ -21,10 +21,12 @@
     <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
   </PropertyGroup>
   <ItemGroup>
+    <Compile Include="Minu_Oma_Moodul.py" />
     <Compile Include="Teema1_Lin_programmid.py" />
     <Compile Include="Teema2_Valikud.py" />
     <Compile Include="Teema3_Kordused.py" />
     <Compile Include="Teema4_List.py" />
+    <Compile Include="Teema_5_Funktsioonid.py" />
     <Compile Include="Too_1_1.py" />
     <Compile Include="Too_1_3.py" />
     <Compile Include="Too_3_1.py" />
